@@ -1,0 +1,16 @@
+_time,username,src_ip,event_type,status,reason
+2026-11-25 08:00:12,jdoe,192.0.2.10,login,success,Valid credentials
+2026-11-25 08:05:33,asmith,192.0.2.15,login,failed,Incorrect password
+2026-11-25 08:05:48,asmith,192.0.2.15,login,failed,Incorrect password
+2026-11-25 08:06:02,asmith,192.0.2.15,login,failed,Incorrect password
+2026-11-25 08:06:17,asmith,192.0.2.15,login,failed,Incorrect password
+2026-11-25 08:06:45,asmith,192.0.2.15,login,success,Valid credentials
+2026-11-25 08:15:10,mjones,192.0.2.20,login,success,Valid credentials
+2026-11-25 08:20:11,admin,192.0.2.30,login,failed,Incorrect password
+2026-11-25 08:20:30,admin,192.0.2.30,login,failed,Incorrect password
+2026-11-25 08:20:55,admin,192.0.2.30,login,failed,Incorrect password
+2026-11-25 08:21:10,admin,192.0.2.30,login,locked,Account lockout threshold reached
+2026-11-25 08:35:12,jdoe,192.0.2.10,login,success,Valid credentials
+2026-11-25 08:40:20,asmith,192.0.2.15,login,failed,Incorrect password
+2026-11-25 08:41:00,asmith,192.0.2.15,login,failed,Incorrect password
+2026-11-25 09:00:15,mjones,192.0.2.20,login,success,Valid credentials
